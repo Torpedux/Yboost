@@ -1,0 +1,6 @@
+venv/
+data/
+__pycache__/
+models/
+outputs/
+outputs/predictions_9_mois_2025.csv
